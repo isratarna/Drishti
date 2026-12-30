@@ -1,0 +1,12 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:tools="http://schemas.android.com/tools"
+  android:accessibilityEventTypes="typeWindowStateChanged"
+  android:accessibilityFeedbackType="feedbackSpoken"
+  android:accessibilityFlags="flagRetrieveInteractiveWindows|flagRequestFilterKeyEvents"
+  android:canPerformGestures="true"
+  android:canRequestFilterKeyEvents="true"
+  android:canRetrieveWindowContent="true"
+  android:canTakeScreenshot="true"
+  android:description="@string/drishti_accessibility_description"
+  android:isAccessibilityTool="true"
+  tools:targetApi="31" />

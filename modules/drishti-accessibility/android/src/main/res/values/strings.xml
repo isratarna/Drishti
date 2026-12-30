@@ -1,0 +1,3 @@
+<resources>
+  <string name="drishti_accessibility_description">আপনার মুখের কথা শুনে দৃষ্টি স্ক্রিন পড়ে, ট্যাপ করে ও লেখে। কমান্ড চলার সময় স্ক্রিনের লেখা ও ছবি Anthropic-এর Claude AI-তে পাঠানো হয়।\n\nDrishti reads the screen, taps and types when you ask it to. While a command runs, screen contents are sent to Anthropic\'s Claude AI.</string>
+</resources>
